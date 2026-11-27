@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <!-- Main heading of the form -->
+    <h1>Student Registration Form</h1>
+
+    <!-- Form starts here -->
+    <form>
+
+        <!-- Asking for student's name -->
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name">
+<!--Break tag -->
+        <br><br> 
+
+        <!-- Asking for email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+
+        <br><br>
+
+        <!-- Asking for password -->
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password">
+
+        <br><br>
+
+        <!-- Asking for age -->
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age">
+
+        <br><br>
+
+        <!-- Radio buttons for gender -->
+        <label>Gender:</label>
+
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <br><br>
+
+        <!-- Dropdown for selecting a department -->
+        <label for="department">Department:</label>
+        <select id="department" name="department">
+
+            <option value="">Select Department</option>
+            <option value="software">Software Engineering</option>
+            <option value="computer">Computer Science</option>
+            <option value="it">Information Technology</option>
+
+        </select>
+
+        <br><br>
+
+        <!-- Checkbox for interests -->
+        <label>Interests:</label>
+
+        <input type="checkbox" id="coding" name="interest" value="Coding">
+        <label for="coding">Coding</label>
+
+        <input type="checkbox" id="design" name="interest" value="Design">
+        <label for="design">UI/UX Design</label>
+
+        <br><br>
+
+        <!-- Text area for address -->
+        <label for="address">Address:</label>
+        <br>
+        <textarea id="address" name="address" rows="4" cols="30"></textarea>
+
+        <br><br>
+
+        <!-- Submit button -->
+        <input type="submit" value="Register">
+
+        <!-- Reset button clears the form -->
+        <input type="reset" value="Clear">
+
+    </form>
+
+</body>
+</html>

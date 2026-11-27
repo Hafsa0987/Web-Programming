@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Assignment 3 - Basic Template</title>
+<style>
+  /* Include padding and border inside the set width/height */
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: "Times New Roman", serif;
+    background-color: #ffffff;
+  }
+
+  /* Centered fixed-width container for the whole page. # is used in an html to select an element by an id */
+  #wrapper {
+    width: 1000px;
+    margin: 0 auto;
+  }
+
+  /* ---------- Header ---------- */
+  #header {
+    width: 100%;
+    height: 50px;
+    background-color: #333333;
+    overflow: hidden;           /* contains the floated children */
+  }
+
+  #logo {
+    float: left;
+    width: 30px;
+    height: 50px;
+    margin-left: 60px;
+    margin-right: 8px;
+  }
+  #logo img {
+    width: 26px;
+    height: 26px;
+    margin-top: 12px;
+    filter: invert(60%);        /* turns the black logo grey */
+  }
+
+  #menu { float: left; }
+  #menu a {
+    float: left;                /* places links side by side */
+    width: 56px;
+    height: 28px;
+    margin: 11px 4px 0 0;
+    padding: 0;
+    line-height: 28px;          /* same as height: centers text vertically */
+    text-align: center;         /* centers text horizontally */
+    background-color: #000000;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: bold;
+    text-decoration: none;      /* removes the default underline */
+    border-radius: 4px;
+  }
+
+  #search {
+    float: right;
+    width: 280px;
+    margin: 13px 40px 0 0;
+  }
+  /* Text field and button share the same size so they line up */
+  #search input[type="text"],
+  #search input[type="submit"] {
+    float: left;
+    width: 130px;
+    height: 24px;
+    margin: 0 10px 0 0;
+    padding: 0 6px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    font-size: 10px;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+  }
+  #search input[type="submit"] {
+    margin-right: 0;
+    font-weight: bold;
+    text-align: center;
+  }
+
+  /* ---------- Slider ---------- */
+  #slider {
+    width: 100%;
+    height: 180px;
+    background-color: #9acd32;
+  }
+  #slider p {
+    margin: 0;
+    padding-top: 80px;          /* pushes the text to the vertical middle */
+    color: #5f8a1c;
+    font-size: 16px;
+    text-align: center;
+  }
+
+  /* ---------- Content boxes ---------- */
+  /* Width math: 4 boxes x 220px + 5 gaps x 24px = 1000px */
+  #content {
+    width: 100%;
+    height: 360px;
+    background-color: #ddd6d6;
+    overflow: hidden;
+  }
+  .box {
+    float: left;
+    width: 220px;
+    height: 150px;
+    margin: 20px 0 0 24px;      /* top gap and left gap between boxes */
+    background-color: #c2c2c2;
+  }
+
+  /* ---------- Footer ---------- */
+  #footer {
+    clear: both;
+    width: 100%;
+    height: 36px;
+    background-color: #333333;
+  }
+  #footer p {
+    margin: 0;
+    line-height: 36px;          /* vertically centers the text */
+    color: #cccccc;
+    font-size: 11px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div id="wrapper">
+
+  <!-- Header: logo, menu links and search form -->
+  <div id="header">
+    <div id="logo">
+      <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Logo"></a>
+    </div>
+    <div id="menu">
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">About Us</a>
+      <a href="#">Contact</a>
+    </div>
+    <div id="search">
+      <input type="text" placeholder="Enter your query">
+      <input type="submit" value="Search">
+    </div>
+  </div>
+
+  <!-- Slider (shown as text only) -->
+  <div id="slider">
+    <p>This is the slider. It is shown as a text here.</p>
+  </div>
+
+  <!-- Content: 8 boxes, 4 per row -->
+  <div id="content">
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+  </div>
+
+  <!-- Footer -->
+  <div id="footer">
+    <p>Developed by SE-5 Team Web Programming</p>
+  </div>
+
+</div>
+</body>
+</html>

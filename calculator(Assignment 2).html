@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator Template</title>
+</head>
+
+<body>
+
+    <form>
+        <!--
+            cellpadding = the space INSIDE each cell, between the cell's border
+            cellspacing = the space BETWEEN cells (the gap separating one cell
+            from the next
+        -->
+        <table border="0" cellpadding="5" cellspacing="5" bgcolor="#f8f8f8" align="center">
+
+            <!-- Display screen (spans all 4 columns) -->
+            <tr>
+                <td colspan="4">
+                    <input type="text" name="display" style="width: 270px; height: 60px; text-align: right; font-size: 24px">
+                </td>
+            </tr>
+
+            <!-- Row 1 -->
+            <tr>
+                <td><input type="submit" value="&#8730;" style="width: 60px; height: 40px"></td>
+                <td><input type="submit" value="(" style="width: 60px; height: 40px"></td>
+                <td><input type="submit" value=")" style="width: 60px; height: 40px"></td>
+                <td><input type="submit" value="%" style="width: 60px; height: 40px"></td>
+            </tr>
+
+            <!-- Row 2 -->
+            <tr>
+                <td><input type="submit" value="7" style="width: 60px; height: 40px"></td>
+                <td><input type="submit" value="8" style="width: 60px; height: 40px"></td>
+                <td><input type="submit" value="9" style="width: 60px; height: 40px"></td>
+                <td><input type="submit" value="/" style="width: 60px; height: 40px"></td>
+            </tr>
+
+            <!-- Row 3 -->
+            <tr>
+                <td><input type="submit" value="4" style="width: 60px; height: 40px"></td>
+                <td><input type="submit" value="5" style="width: 60px; height: 40px"></td>
+                <td><input type="submit" value="6" style="width: 60px; height: 40px"></td>
+                <td><input type="submit" value="&times;" style="width: 60px; height: 40px"></td>
+            </tr>
+
+            <!-- Row 4 -->
+            <tr>
+                <td><input type="submit" value="1" style="width: 60px; height: 40px"></td>
+                <td><input type="submit" value="2" style="width: 60px; height: 40px"></td>
+                <td><input type="submit" value="3" style="width: 60px; height: 40px"></td>
+                <td><input type="submit" value="-" style="width: 60px; height: 40px"></td>
+            </tr>
+
+            <!-- Row 5: "0" spans 2 columns, "+" spans 2 rows -->
+            <tr>
+                <td colspan="2">
+                    <input type="submit" value="0" style="width: 130px; height: 40px">
+                </td>
+                <td><input type="submit" value="." style="width: 60px; height: 40px"></td>
+                <td rowspan="2">
+                    <input type="submit" value="+" style="width: 60px; height: 90px">
+                </td>
+            </tr>
+
+            <!-- Row 6: "Del" and "=" (spans 2 columns) -->
+            <tr>
+                <td>
+                    <input type="submit" value="Del" style="background-color: red; color: white; width: 60px; height: 40px">
+                </td>
+                <td colspan="2">
+                    <input type="submit" value="=" style="background-color: green; color: white; width: 130px; height: 40px">
+                </td>
+            </tr>
+
+        </table>
+    </form>
+
+</body>
+
+</html>
